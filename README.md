@@ -1,45 +1,60 @@
 # STELLA Calendar
 
-개인 일정, 운동 기록, 문서와 메모를 함께 관리하는 무료 캘린더 앱입니다.
+일정, 운동 기록, 문서와 메모를 한곳에서 관리하는 무료 캘린더 앱입니다.
 
-<p align="center">
-  <a href="https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/STELLA_Calendar_Setup_v1.0.0%2B8.exe"><img src="https://img.shields.io/badge/Windows_Download-v1.0.0%2B8-2563EB?style=for-the-badge&amp;logo=windows&amp;logoColor=white&amp;labelColor=2563EB" alt="Windows용 STELLA Calendar v1.0.0+8 설치 파일 직접 다운로드" /></a>
-</p>
+## Windows 설치 파일
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.0.0%2B8-1f2937?style=flat-square" alt="Version v1.0.0+8" />
-  <img src="https://img.shields.io/badge/Installer-162.1_MB-0369a1?style=flat-square" alt="Installer size 162.1 MB" />
-  <img src="https://img.shields.io/badge/Status-Pre--release-f59e0b?style=flat-square" alt="Pre-release" />
-</p>
+### [⬇️ STELLA Calendar v1.0.0+8 설치 파일 다운로드](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/STELLA_Calendar_Setup_v1.0.0%2B8.exe)
 
-<p align="center">
-  <a href="https://stella-calendar-2026.web.app/"><img src="https://img.shields.io/badge/Mobile_Web_App-Open-0F766E?style=for-the-badge" alt="모바일 웹 앱 바로 사용하기" /></a>
-</p>
+**v1.0.0+8은 직원 실사용 확인을 위한 시험 배포 버전입니다.**
 
-## 설치 방법
+### 설치 및 업데이트
 
-1. 위의 파란색 버튼을 눌러 Windows 설치 파일을 내려받습니다.
-2. 설치 파일을 실행하고 안내에 따라 설치합니다.
-3. STELLA Calendar를 실행하고 계정으로 로그인합니다.
+- **처음 설치하는 경우:** 설치 파일을 내려받아 실행한 뒤 안내에 따라 설치하고 로그인하세요.
+- **기존 사용자인 경우:** 설치 파일을 실행해 업데이트하세요. 앱을 먼저 삭제하거나 새 계정을 만들지 마세요. 기존 계정과 사용자 데이터, 설정은 유지됩니다.
+- 설치가 끝나면 STELLA Calendar를 실행해 계정에 로그인하세요.
 
-기존 사용자는 앱을 삭제하거나 다시 가입하지 말고 설치 파일을 실행해 업데이트하세요. 기존 일정과 설정을 유지할 수 있습니다.
+### 이번 업데이트
 
-> **시험 배포 안내:** v1.0.0+8은 시험 배포이며 직원 PC에서 검증 중입니다. 이 버전의 신규 설치 및 PC↔iPhone 양방향 동기화 검증은 아직 완료되지 않았습니다. 이미지형 PDF는 OCR이 지원되지 않아 등록할 수 없습니다.
+- 일정 동기화 복원 과정의 안정성을 개선했습니다.
+- Filee 문서 변환 기능과 Garmin Bridge가 설치 파일에 포함됩니다.
+- v1.0.0+8의 신규 설치 및 PC와 아이폰 사이 양방향 동기화는 아직 실사용 확인 중입니다. 확인이 끝나기 전까지 시험 배포로 안내합니다.
 
-## 주요 기능
+### 모바일 캘린더
 
-- 일정 관리와 PC·모바일 동기화
-- Garmin 운동 기록 연동
-- 운동 기록 및 Insight
-- STELLA Work 문서 관리
-- 빠른 메모
+[📱 STELLA Calendar 모바일 웹 바로 열기](https://stella-calendar-2026.web.app/)
 
-## 기술 정보 및 라이선스
+휴대전화 브라우저에서 열어 사용하거나 홈 화면에 추가할 수 있습니다.
 
-Filee 문서 변환 엔진과 Garmin Bridge는 설치 파일에 포함되어 있어 별도 설치가 필요 없습니다. 체크섬과 라이선스·제3자 고지는 Release 자산에 제공됩니다. 일반 사용자는 설치할 때 이 파일들을 별도로 내려받을 필요가 없습니다.
+### 참고해 주세요
 
-현재 업데이트는 수동 방식입니다. 최신 설치 파일을 내려받아 기존 설치 위에 실행하세요. 자동 업데이트 서명 및 신뢰 설정은 변경하지 않았습니다.
+- Windows 설치 파일은 무료 개인용 미서명 배포본입니다. Windows에서 게시자를 확인할 수 없다는 안내가 나타날 수 있습니다.
+- 기존 사용자는 설치 전에 앱을 삭제하지 마세요.
+- 이미지로만 이루어진 PDF는 글자 인식(OCR)이 지원되지 않아 문서 검색에 등록할 수 없습니다.
+- GitHub의 **Source code (zip/tar.gz)**는 설치 파일이 아닙니다. 위 설치 파일 링크를 이용하세요.
 
-GitHub가 표시하는 **Source code (zip/tar.gz)**는 공개 배포 저장소의 파일 아카이브이며 앱 설치 파일이 아닙니다. 내려받을 필요가 없습니다. 실제 STELLA Calendar 개발 소스코드는 비공개 저장소에 보관됩니다.
+**Developed by STELLA**
 
-정식 안정 버전은 [v1.0.0+4 Release](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/tag/v1.0.0%2B4)에서 받을 수 있습니다.
+---
+
+## 기술 변경 이력
+
+v1.0.0+8은 일정 동기화 초기 복원 과정에서 체크포인트가 정상 기록되도록 보완하고, 복원 완료 후 기존 전송 절차가 이어지도록 수정했습니다. 기존 계정·세대·전송 검증 및 데이터 보호 조건은 유지합니다.
+
+## 체크섬
+
+설치 파일 SHA-256: `6ECD4FBBB55858529D442A774F2D137904057FE2C90292C45DC3101A1847B865`<br>
+[체크섬 파일 다운로드](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/STELLA_Calendar_Setup_v1.0.0%2B8.exe.sha256)
+
+## 라이선스 및 제3자 고지
+
+- [Filee 라이선스](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/FILEE_LICENSE-v2.7.0.txt)
+- [Filee 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/FILEE_THIRD-PARTY-NOTICES-v2.7.0.md)
+- [Garmin Bridge 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/GARMIN_BRIDGE_THIRD_PARTY_NOTICES.md)
+- [전체 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/THIRD_PARTY_NOTICES.md)
+
+## 배포 정보
+
+- 배포 버전: v1.0.0+8 시험 배포
+- 배포일: 2026년 12월 29일 (GitHub 공개 시각 기준)
+- [이전 정식 안정 버전 v1.0.0+4](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/tag/v1.0.0%2B4)
