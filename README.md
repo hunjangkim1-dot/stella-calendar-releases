@@ -3,12 +3,12 @@
 개인 일정, 운동 기록, 문서와 메모를 함께 관리하는 무료 캘린더 앱입니다.
 
 <p align="center">
-  <a href="https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B7/STELLA_Calendar_Setup_v1.0.0%2B7.exe"><img src="https://img.shields.io/badge/Windows_Download-v1.0.0%2B7-2563EB?style=for-the-badge&amp;logo=windows&amp;logoColor=white&amp;labelColor=2563EB" alt="Windows용 STELLA Calendar v1.0.0+7 설치 파일 직접 다운로드" /></a>
+  <a href="https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/STELLA_Calendar_Setup_v1.0.0%2B8.exe"><img src="https://img.shields.io/badge/Windows_Download-v1.0.0%2B8-2563EB?style=for-the-badge&amp;logo=windows&amp;logoColor=white&amp;labelColor=2563EB" alt="Windows용 STELLA Calendar v1.0.0+8 설치 파일 직접 다운로드" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.0.0%2B7-1f2937?style=flat-square" alt="Version v1.0.0+7" />
-  <img src="https://img.shields.io/badge/Installer-163.5_MB-0369a1?style=flat-square" alt="Installer size 163.5 MB" />
+  <img src="https://img.shields.io/badge/Version-v1.0.0%2B8-1f2937?style=flat-square" alt="Version v1.0.0+8" />
+  <img src="https://img.shields.io/badge/Installer-162.1_MB-0369a1?style=flat-square" alt="Installer size 162.1 MB" />
   <img src="https://img.shields.io/badge/Status-Pre--release-f59e0b?style=flat-square" alt="Pre-release" />
 </p>
 
@@ -24,7 +24,7 @@
 
 기존 사용자는 앱을 삭제하거나 다시 가입하지 말고 설치 파일을 실행해 업데이트하세요. 기존 일정과 설정을 유지할 수 있습니다.
 
-> **시험 배포 안내:** 신규 Windows PC 최초 설치는 확인했습니다. 신규 계정의 회원가입 직후 자동 동기화 수정은 직원 PC에서 실사용 검증 중입니다. 이미지형 PDF는 OCR이 지원되지 않아 등록할 수 없습니다.
+> **시험 배포 안내:** v1.0.0+8은 시험 배포이며 직원 PC에서 검증 중입니다. 이 버전의 신규 설치 및 PC↔iPhone 양방향 동기화 검증은 아직 완료되지 않았습니다. 이미지형 PDF는 OCR이 지원되지 않아 등록할 수 없습니다.
 
 ## 주요 기능
 
