@@ -3,7 +3,7 @@
 개인 일정, 운동 기록, 문서와 메모를 함께 관리하는 무료 캘린더 앱입니다.
 
 <p align="center">
-  <a href="https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B6/STELLA_Calendar_Setup_v1.0.0%2B6.exe"><img src="https://img.shields.io/badge/Windows_Download-v1.0.0%2B6-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Windows용 STELLA Calendar 설치 파일 다운로드" /></a>
+  <a href="https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B6/STELLA_Calendar_Setup_v1.0.0%2B6.exe"><img src="https://img.shields.io/badge/Windows_Download-v1.0.0%2B6-2563EB?style=for-the-badge&amp;logo=windows&amp;logoColor=white&amp;labelColor=2563EB" alt="Windows용 STELLA Calendar 설치 파일 다운로드" /></a>
 </p>
 
 <p align="center">
