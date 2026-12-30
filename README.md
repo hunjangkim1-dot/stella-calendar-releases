@@ -4,9 +4,9 @@
 
 ## Windows 설치 파일
 
-### [⬇️ STELLA Calendar v1.0.0+8 설치 파일 다운로드](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/STELLA_Calendar_Setup_v1.0.0%2B8.exe)
+### [⬇️ STELLA Calendar v1.0.0+9 설치 파일 다운로드](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B9/STELLA_Calendar_Setup_v1.0.0%2B9.exe)
 
-**v1.0.0+8은 직원 실사용 확인을 위한 시험 배포 버전입니다.**
+**v1.0.0+9은 직원 실사용 확인을 위한 시험 배포 버전입니다.**
 
 ### 설치 및 업데이트
 
@@ -16,9 +16,9 @@
 
 ### 이번 업데이트
 
-- 일정 동기화 복원 과정의 안정성을 개선했습니다.
+- 동일 날짜·제목 일정 삭제 후 재등록 시 발생하던 stable syncId 저장 충돌을 수정했습니다.
 - Filee 문서 변환 기능과 Garmin Bridge가 설치 파일에 포함됩니다.
-- v1.0.0+8의 신규 설치 및 PC와 아이폰 사이 양방향 동기화는 아직 실사용 확인 중입니다. 확인이 끝나기 전까지 시험 배포로 안내합니다.
+- v1.0.0+9은 회사 PC 기존 계정에서 확인을 진행했습니다. 직원 PC 신규 계정 자동 동기화는 아직 검증 중이므로 시험 배포로 안내합니다.
 
 ### 모바일 캘린더
 
@@ -39,22 +39,22 @@
 
 ## 기술 변경 이력
 
-v1.0.0+8은 일정 동기화 초기 복원 과정에서 체크포인트가 정상 기록되도록 보완하고, 복원 완료 후 기존 전송 절차가 이어지도록 수정했습니다. 기존 계정·세대·전송 검증 및 데이터 보호 조건은 유지합니다.
+v1.0.0+9은 일정 저장 의도마다 고유한 planId를 사용해 삭제 후 재등록 시 발생하던 stable syncId 충돌을 수정했습니다. 기존 계정·데이터 보호 조건은 유지합니다.
 
 ## 체크섬
 
-설치 파일 SHA-256: `6ECD4FBBB55858529D442A774F2D137904057FE2C90292C45DC3101A1847B865`<br>
-[체크섬 파일 다운로드](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/STELLA_Calendar_Setup_v1.0.0%2B8.exe.sha256)
+설치 파일 SHA-256: `B00FF20649A9C65E7B8125242DA7106B93611B41EEAAA9916EA00E58B22AF293`<br>
+[체크섬 파일 다운로드](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B9/STELLA_Calendar_Setup_v1.0.0%2B9.exe.sha256)
 
 ## 라이선스 및 제3자 고지
 
-- [Filee 라이선스](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/FILEE_LICENSE-v2.7.0.txt)
-- [Filee 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/FILEE_THIRD-PARTY-NOTICES-v2.7.0.md)
-- [Garmin Bridge 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/GARMIN_BRIDGE_THIRD_PARTY_NOTICES.md)
-- [전체 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B8/THIRD_PARTY_NOTICES.md)
+- [Filee 라이선스](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B9/FILEE_LICENSE-v2.7.0.txt)
+- [Filee 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B9/FILEE_THIRD-PARTY-NOTICES-v2.7.0.md)
+- [Garmin Bridge 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B9/GARMIN_BRIDGE_THIRD_PARTY_NOTICES.md)
+- [전체 제3자 고지](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/download/v1.0.0%2B9/THIRD_PARTY_NOTICES.md)
 
 ## 배포 정보
 
-- 배포 버전: v1.0.0+8 시험 배포
-- 배포일: 2026년 12월 29일 (GitHub 공개 시각 기준)
+- 배포 버전: v1.0.0+9 시험 배포
+- 배포일: 2026년 12월 30일 (GitHub 공개 시각 기준)
 - [이전 정식 안정 버전 v1.0.0+4](https://github.com/hunjangkim1-dot/stella-calendar-releases/releases/tag/v1.0.0%2B4)
